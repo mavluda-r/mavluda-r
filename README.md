@@ -46,7 +46,8 @@
 <br/>
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=dark&font=Baloo%202" width="60%" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=dark&font=Baloo%202" width="48%" alt="LeetCode Stats" />
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=YOUR_CODEFORCES_USERNAME&theme=radical" width="48%" alt="Codeforces Stats" />
 </div>
 
 ---
