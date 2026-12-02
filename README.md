@@ -36,10 +36,11 @@
 
 ---
 
+
 ### 📊 GitHub & Problem Solving Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mavluda-r&theme=radical&hide_border=true" width="48%" alt="GitHub Streak" />
 </div>
 
@@ -47,7 +48,7 @@
 
 <div align="center">
   <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=dark&font=Baloo%202" width="48%" alt="LeetCode Stats" />
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=YOUR_CODEFORCES_USERNAME&theme=radical" width="48%" alt="Codeforces Stats" />
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mavluda" width="48%" alt="Codeforces Stats" />
 </div>
 
 ---
@@ -55,3 +56,4 @@
 <div align="center">
   <sub>⭐️ <i>"Focus on continuous improvement, one commit at a time."</i></sub>
 </div>
+
