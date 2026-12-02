@@ -1,11 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=Hi%20there,%20I'm%20Mavluda%20👋&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20|%20Java%20&%20Backend%20Developer&descFontSize=20&descAlignY=62" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,100:a82f62&height=210&section=header&text=Hi%20there,%20I'm%20Mavluda%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20|%20Java%20&%20Backend%20Developer&descFontSize=18&descAlignY=62" width="100%"/>
 </div>
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mavluda-rakhimkulieva/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/r_mavluda)
+
 </div>
 
 ---
@@ -36,24 +37,25 @@
 
 ---
 
-
 ### 📊 GitHub & Problem Solving Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mavluda-r&theme=radical&hide_border=true" width="48%" alt="GitHub Streak" />
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true" width="100%" alt="GitHub Stats" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=mavluda-r&theme=radical&hide_border=true" width="100%" alt="GitHub Streak" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=radical&font=Baloo%202&ext=heatmap" width="100%" alt="LeetCode Stats" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mavluda&theme=radical&disable_animations=true" width="100%" alt="Codeforces Stats" />
+      </td>
+    </tr>
+  </table>
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=dark&font=Baloo%202" width="48%" alt="LeetCode Stats" />
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mavluda" width="48%" alt="Codeforces Stats" />
-</div>
-
----
-
-<div align="center">
-  <sub>⭐️ <i>"Focus on continuous improvement, one commit at a time."</i></sub>
-</div>
-
