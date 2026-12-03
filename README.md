@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
----
+<!--
 
 - ### 📊 GitHub & Problem Solving Stats
 - 
@@ -58,4 +58,4 @@
 -       </td>
 -     </tr>
 -   </table>
-- </div>
+- </div> -->
