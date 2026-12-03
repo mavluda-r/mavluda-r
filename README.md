@@ -37,25 +37,25 @@
 
 ---
 
-### 📊 GitHub & Problem Solving Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats-fast.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true" width="100%" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=mavluda-r&theme=radical&hide_border=true" width="100%" alt="GitHub Streak" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=radical&font=Baloo%202&ext=heatmap" width="100%" alt="LeetCode Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mavluda&theme=radical&disable_animations=true" width="100%" alt="Codeforces Stats" />
-      </td>
-    </tr>
-  </table>
-</div>
+- ### 📊 GitHub & Problem Solving Stats
+- 
+- <div align="center">
+-   <table>
+-     <tr>
+-       <td align="center" width="50%">
+-         <img src="https://github-readme-stats-fast.vercel.app/api?username=mavluda-r&show_icons=true&theme=radical&hide_border=true" width="100%" alt="GitHub Stats" />
+-       </td>
+-       <td align="center" width="50%">
+-         <img src="https://github-readme-streak-stats.herokuapp.com/?user=mavluda-r&theme=radical&hide_border=true" width="100%" alt="GitHub Streak" />
+-       </td>
+-     </tr>
+-     <tr>
+-       <td align="center" width="50%">
+-         <img src="https://leetcard.jacoblin.cool/mavluda-r?theme=radical&font=Baloo%202&ext=heatmap" width="100%" alt="LeetCode Stats" />
+-       </td>
+-       <td align="center" width="50%">
+-         <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Mavluda&theme=radical&disable_animations=true" width="100%" alt="Codeforces Stats" />
+-       </td>
+-     </tr>
+-   </table>
+- </div>
